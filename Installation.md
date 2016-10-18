@@ -26,5 +26,22 @@ Checking connectivity... done.
 ```
 
 # Build
+In order to build IVA, npm and bower are needed. 
+
+1. Install [node.js](https://nodejs.org/en/)
+2. Install bower by executing
+
+```
+$ npm install -g bower
+```
+
+Once you have npm and bower installed, execute the following commands
+
+```
+$ npm install
+$ bower install
+```
+
+Two new directories named **node_modules** and **bower_components** would have been created after the above execution. 
 
 # Configuration
