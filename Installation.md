@@ -3,9 +3,8 @@ IVA is an open-source project and can be downloaded either as package(tar.gz) fr
 
 Default develop branch can be downloaded by executing:
 
-$ git clone https://github.com/opencb/iva.git
-
 ```
+$ git clone https://github.com/opencb/iva.git
 Cloning into 'iva'...
 remote: Counting objects: 624, done.
 remote: Total 624 (delta 0), reused 0 (delta 0), pack-reused 624
@@ -16,9 +15,8 @@ Checking connectivity... done.
 
 Latest stable release at master branch can be downloaded by executing:
 
-$ git clone -b master https://github.com/opencb/iva.git
-
 ```
+$ git clone -b master https://github.com/opencb/iva.git
 Cloning into 'iva'...
 remote: Counting objects: 624, done.
 remote: Total 624 (delta 0), reused 0 (delta 0), pack-reused 624
