@@ -36,7 +36,7 @@ You may need to use sudo (for OSX, *nix, BSD etc) or run your command shell as A
 ```
 $ npm install -g bower
 ```
-3. To install grunt, run
+To install grunt, run
 
 ```
  npm install -g grunt-cli
